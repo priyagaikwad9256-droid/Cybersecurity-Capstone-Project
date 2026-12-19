@@ -1,0 +1,24 @@
+
+Nmap Vulnerability Assessment Report
+
+Tool: Nmap 7.99
+Target: 127.0.0.1 (Localhost)
+Scan Type: Service Version Detection
+Command: nmap -sV 127.0.0.1
+
+Host Status: UP
+Total TCP Ports Scanned: 1000
+Open Ports: 0
+Closed Ports: 1000
+
+Assessment:
+No open TCP ports were detected
+among the 1000 scanned ports.
+
+Conclusion:
+No exposed TCP services were identified
+during this scan. This result does not
+confirm that the system is vulnerability-free.
+
+Status: Scan Completed
+
